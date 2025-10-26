@@ -1,0 +1,7 @@
+C:\MyServices\DatabaseBackupWinService\bin\Debug\DatabaseBackupWinService.exe.config
+C:\MyServices\DatabaseBackupWinService\bin\Debug\DatabaseBackupWinService.exe
+C:\MyServices\DatabaseBackupWinService\bin\Debug\DatabaseBackupWinService.pdb
+C:\MyServices\DatabaseBackupWinService\obj\Debug\DatabaseBackupWinService.csproj.AssemblyReference.cache
+C:\MyServices\DatabaseBackupWinService\obj\Debug\DatabaseBackupWinService.csproj.CoreCompileInputs.cache
+C:\MyServices\DatabaseBackupWinService\obj\Debug\DatabaseBackupWinService.exe
+C:\MyServices\DatabaseBackupWinService\obj\Debug\DatabaseBackupWinService.pdb

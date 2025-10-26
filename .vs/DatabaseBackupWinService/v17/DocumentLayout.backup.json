@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MyServices\\DatabaseBackupWinService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8B268FEF-0430-40C3-B531-922CC28252EB}|DatabaseBackupWinService.csproj|c:\\myservices\\databasebackupwinservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B268FEF-0430-40C3-B531-922CC28252EB}|DatabaseBackupWinService.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B268FEF-0430-40C3-B531-922CC28252EB}|DatabaseBackupWinService.csproj|c:\\myservices\\databasebackupwinservice\\databasebackupwinservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B268FEF-0430-40C3-B531-922CC28252EB}|DatabaseBackupWinService.csproj|solutionrelative:databasebackupwinservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B268FEF-0430-40C3-B531-922CC28252EB}|DatabaseBackupWinService.csproj|c:\\myservices\\databasebackupwinservice\\databasebackupwinservice.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B268FEF-0430-40C3-B531-922CC28252EB}|DatabaseBackupWinService.csproj|solutionrelative:databasebackupwinservice.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B268FEF-0430-40C3-B531-922CC28252EB}|DatabaseBackupWinService.csproj|c:\\myservices\\databasebackupwinservice\\projectinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B268FEF-0430-40C3-B531-922CC28252EB}|DatabaseBackupWinService.csproj|solutionrelative:projectinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B268FEF-0430-40C3-B531-922CC28252EB}|DatabaseBackupWinService.csproj|c:\\myservices\\databasebackupwinservice\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{8B268FEF-0430-40C3-B531-922CC28252EB}|DatabaseBackupWinService.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B268FEF-0430-40C3-B531-922CC28252EB}|DatabaseBackupWinService.csproj|c:\\myservices\\databasebackupwinservice\\projectinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8B268FEF-0430-40C3-B531-922CC28252EB}|DatabaseBackupWinService.csproj|solutionrelative:projectinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DatabaseBackupWinService.Designer.cs",
+              "DocumentMoniker": "C:\\MyServices\\DatabaseBackupWinService\\DatabaseBackupWinService.Designer.cs",
+              "RelativeDocumentMoniker": "DatabaseBackupWinService.Designer.cs",
+              "ToolTip": "C:\\MyServices\\DatabaseBackupWinService\\DatabaseBackupWinService.Designer.cs*",
+              "RelativeToolTip": "DatabaseBackupWinService.Designer.cs*",
+              "ViewState": "AgIAABIAAAAAAAAAAAAiwCAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T18:35:37.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProjectInstaller.cs",
+              "DocumentMoniker": "C:\\MyServices\\DatabaseBackupWinService\\ProjectInstaller.cs",
+              "RelativeDocumentMoniker": "ProjectInstaller.cs",
+              "ToolTip": "C:\\MyServices\\DatabaseBackupWinService\\ProjectInstaller.cs",
+              "RelativeToolTip": "ProjectInstaller.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAlwB8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T16:28:44.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProjectInstaller.cs [Design]",
+              "DocumentMoniker": "C:\\MyServices\\DatabaseBackupWinService\\ProjectInstaller.cs",
+              "RelativeDocumentMoniker": "ProjectInstaller.cs",
+              "ToolTip": "C:\\MyServices\\DatabaseBackupWinService\\ProjectInstaller.cs [Design]",
+              "RelativeToolTip": "ProjectInstaller.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T16:28:39.224Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DatabaseBackupWinService.cs",
+              "DocumentMoniker": "C:\\MyServices\\DatabaseBackupWinService\\DatabaseBackupWinService.cs",
+              "RelativeDocumentMoniker": "DatabaseBackupWinService.cs",
+              "ToolTip": "C:\\MyServices\\DatabaseBackupWinService\\DatabaseBackupWinService.cs",
+              "RelativeToolTip": "DatabaseBackupWinService.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAUwC8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T16:15:51.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\MyServices\\DatabaseBackupWinService\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\MyServices\\DatabaseBackupWinService\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwBgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T16:21:16.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\MyServices\\DatabaseBackupWinService\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\MyServices\\DatabaseBackupWinService\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-22T16:18:37.982Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
